@@ -1,0 +1,5 @@
+# Los scripts de Bash deben quedar con saltos de linea de Linux (LF),
+# incluso si se clonan en Windows. Con CRLF, bash falla con errores raros.
+*.sh   text eol=lf
+*.conf text eol=lf
+*.txt  text eol=lf

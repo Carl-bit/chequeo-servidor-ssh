@@ -1,0 +1,7 @@
+HOST=servidor-sano
+UPTIME=up 10 days
+NUCLEOS=4
+CARGA=0.50
+MEMORIA=45
+DISCO=/|30
+DOCKER=web|running

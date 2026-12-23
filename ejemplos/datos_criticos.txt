@@ -1,0 +1,10 @@
+HOST=servidor-de-prueba
+UPTIME=up 3 days, 4 hours
+NUCLEOS=4
+CARGA=7.20
+MEMORIA=93
+DISCO=/|91
+DISCO=/home|40
+DOCKER=web|running
+DOCKER=api|restarting
+DOCKER=viejo|exited
